@@ -21,7 +21,7 @@ Welcome to the MedVix project wiki — the central documentation hub for our ML 
 |----------|------|
 | GitHub Repository | [berkay-aktas/MedVix](https://github.com/berkay-aktas/MedVix) |
 | Jira Board | [MedVix Scrum Board](https://medvix.atlassian.net/jira/software/projects/SCRUM/boards/1) |
-| Figma Wireframes | _Link to be added_ |
+| Figma Wireframes | [MedVix Wireframes](https://www.figma.com/design/JFhrBflLLmjMYzJIK8Qnbe) |
 | API Docs (local) | http://localhost:8000/docs |
 
 ---
