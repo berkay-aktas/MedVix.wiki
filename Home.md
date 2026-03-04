@@ -20,7 +20,7 @@ Welcome to the MedVix project wiki — the central documentation hub for our ML 
 | Resource | Link |
 |----------|------|
 | GitHub Repository | [berkay-aktas/MedVix](https://github.com/berkay-aktas/MedVix) |
-| Jira Board | _Link to be added_ |
+| Jira Board | [MedVix Scrum Board](https://medvix.atlassian.net/jira/software/projects/SCRUM/boards/1) |
 | Figma Wireframes | _Link to be added_ |
 | API Docs (local) | http://localhost:8000/docs |
 
@@ -79,7 +79,7 @@ Commit format: **Conventional Commits** — `feat:`, `fix:`, `refactor:`, `docs:
 | Action | Owner | Status |
 |--------|-------|--------|
 | Set up GitHub repo structure | Berkay | Done |
-| Create Jira project and epics | Berkay | In Progress |
-| Write 20+ user stories with Gherkin AC | Nisanur | In Progress |
+| Create Jira project and epics | Berkay | Done |
+| Write 20+ user stories with Gherkin AC | Nisanur | Done |
 | Design Figma wireframes for all 7 steps | Özge | In Progress |
 | Set up GitHub Wiki | Arzu Tuğçe | Done |
