@@ -40,6 +40,24 @@ Commit format: **Conventional Commits** — `feat:`, `fix:`, `refactor:`, `docs:
 
 ---
 
+## Sprint Documentation
+
+### Sprint 5 — Polish & User Testing (Weeks 9-10)
+- [Sprint 5 Progress Report](Sprint-5-Progress-Report) — burndown, user testing, performance, Docker
+- [Sprint 5 Accessibility Fix Log](Sprint-5-Accessibility-Fix-Log) — 11 WCAG fixes
+- [Sprint 5 Bug Fix Log](Sprint-5-Bug-Fix-Log) — 14 bugs (13 closed, 1 documented)
+- [Sprint 5 Domain Coverage Test](Sprint-5-Domain-Coverage-Test) — 20/20 domains pass
+
+### Sprint 4 — Full Pipeline (Weeks 7-8)
+- [Sprint 4 Progress Report](Sprint-4-Progress-Report)
+- [Sprint 4 Test Report](Sprint-4-Test-Report)
+- [Sprint 4 Domain Clinical Review](Sprint-4-Domain-Clinical-Review)
+
+### Sprint 3 — Core ML (Weeks 5-6)
+- [Sprint 3 Clinical Tooltip Review](Sprint-3-Clinical-Tooltip-Review)
+
+---
+
 ## Sprint 1 — Foundation & Design (Weeks 1-2)
 
 **Goal**: Set up project infrastructure, define architecture, create backlog, design wireframes.
