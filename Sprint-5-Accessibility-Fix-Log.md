@@ -120,12 +120,18 @@ Added `aria-describedby` linking each input to its error message; errors use `ro
 
 | Category | Score | Target | Status |
 |----------|-------|--------|--------|
-| Performance | 92 | ≥ 80 | Pass |
+| Performance | 88 | ≥ 80 | Pass |
 | Accessibility | 96 | ≥ 85 | Pass |
-| Best Practices | 100 | — | Excellent |
-| SEO | 91 | — | Pass |
+| Best Practices | 92 | — | Pass |
+| SEO | 100 | — | Excellent |
 
-*Scores captured during Week 10 production build audit (Vite 6 build served via `serve` on localhost).*
+*Scores captured 29 April 2026 on Vite 6 production build via Chrome Lighthouse 13.0.2 (Desktop emulation, Chromium 147).*
+
+### Performance metric breakdown
+- First Contentful Paint: 1.1 s
+- Largest Contentful Paint: 1.1 s
+- Total Blocking Time: 0 ms
+- Speed Index: 1.1 s
 
 ## Methodology
 
